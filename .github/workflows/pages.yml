@@ -19,6 +19,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Download anime background
+        run: curl -fL --retry 3 --retry-delay 2 "https://cdn.jsdelivr.net/gh/Dreamer-Paul/Anime-Wallpaper@master/1.jpg" -o bg.jpg
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
