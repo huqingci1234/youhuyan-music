@@ -2,52 +2,50 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080b14"><meta name="description" content="尤湖沿音乐资源中心：原创音乐、AI音乐工具、制作教程与合法可用的音乐素材。">
-<title>尤湖沿音乐 · 灵感与声音的收藏地</title>
+<meta name="theme-color" content="#080b14">
+<meta name="description" content="尤湖沿音乐软件分享站">
+<title>尤湖沿音乐 · 软件分享</title>
 <style>
 :root{color-scheme:dark;--ink:#f7f5f2;--muted:#b7bac7;--line:rgba(255,255,255,.15);--gold:#e6c99b}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;min-height:100vh;color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:#080b14}
 body:before{content:"";position:fixed;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(5,8,17,.94),rgba(5,8,17,.77) 43%,rgba(5,8,17,.48)),linear-gradient(180deg,rgba(5,8,17,.28),rgba(5,8,17,.78)),url("./bg.jpg") center 35%/cover no-repeat;transform:scale(1.025);animation:backdrop 24s ease-in-out infinite alternate}
 body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 75% 22%,rgba(126,161,190,.16),transparent 38%),linear-gradient(180deg,transparent 55%,#080b14 100%)}
-@keyframes backdrop{from{transform:scale(1.025) translate3d(0,0,0)}to{transform:scale(1.075) translate3d(-.5%,.5%,0)}}
+@keyframes backdrop{from{transform:scale(1.025)}to{transform:scale(1.075) translate3d(-.5%,.5%,0)}}
 .wrap{width:min(1160px,calc(100% - 48px));margin:auto}
 header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.12)}
 .brand{display:flex;align-items:center;gap:13px;font-size:16px;font-weight:650;letter-spacing:.13em}
 .brand-mark{width:37px;height:37px;border:1px solid rgba(230,201,155,.65);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:19px}
-nav{display:flex;gap:30px}nav a{color:#d3d5dc;text-decoration:none;font-size:13px;letter-spacing:.08em;transition:color .2s}nav a:hover{color:var(--gold)}
-.hero{min-height:570px;display:flex;align-items:center;padding:80px 0 94px}.hero-inner{max-width:720px}
+nav{display:flex;gap:26px}nav a{color:#d3d5dc;text-decoration:none;font-size:13px;letter-spacing:.08em}nav a:hover{color:var(--gold)}
+.hero{min-height:440px;display:flex;align-items:center;padding:70px 0 75px}.hero-inner{max-width:760px}
 .kicker{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:11px;letter-spacing:.3em;text-transform:uppercase}.kicker:before{content:"";width:34px;height:1px;background:var(--gold)}
-h1{font-size:clamp(43px,7vw,78px);font-weight:550;letter-spacing:.035em;line-height:1.22;margin:24px 0 20px;text-shadow:0 5px 35px #0008}h1 em{font-style:normal;color:var(--gold)}
-.lead{max-width:570px;color:#d0d1d8;font-size:16px;line-height:2;letter-spacing:.035em}
-.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
-.btn{display:inline-flex;align-items:center;gap:12px;padding:12px 21px;border:1px solid rgba(255,255,255,.32);border-radius:3px;color:#f5f3ef;text-decoration:none;font-size:13px;letter-spacing:.08em;transition:.25s;background:rgba(255,255,255,.045);backdrop-filter:blur(12px)}
-.btn.primary{background:var(--gold);border-color:var(--gold);color:#171717}.btn:hover{transform:translateY(-3px);border-color:var(--gold)}
-.section{padding:42px 0 76px}.section-top{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:24px}
+h1{font-size:clamp(43px,7vw,76px);font-weight:550;letter-spacing:.035em;line-height:1.22;margin:24px 0 20px;text-shadow:0 5px 35px #0008}h1 em{font-style:normal;color:var(--gold)}
+.lead{max-width:580px;color:#d0d1d8;font-size:16px;line-height:2;letter-spacing:.035em}
+.section{padding:20px 0 95px}.section-top{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:24px}
 .section-title{font-size:25px;font-weight:520;letter-spacing:.12em;margin:0}.section-sub{margin:6px 0 0;color:var(--muted);font-size:13px;letter-spacing:.06em}.section-index{color:var(--gold);font-size:11px;letter-spacing:.2em}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.card{position:relative;min-height:205px;padding:25px 22px 22px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.035));backdrop-filter:blur(18px);overflow:hidden;transition:transform .28s,border-color .28s,background .28s}
-.card:before{content:"";position:absolute;left:0;top:0;width:34px;height:1px;background:var(--gold);transition:width .3s}.card:hover{transform:translateY(-6px);border-color:rgba(230,201,155,.55);background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.055))}.card:hover:before{width:100%}
-.card-no{color:var(--gold);font-size:11px;letter-spacing:.2em}.card-icon{font-size:24px;margin:17px 0 5px;filter:saturate(.7)}.card h3{margin:4px 0 8px;font-size:17px;font-weight:550;letter-spacing:.08em}.card p{margin:0;color:#b9bdc9;font-size:12px;line-height:1.9}
-.note{margin:4px 0 66px;padding:20px 24px;border-left:2px solid var(--gold);background:rgba(9,12,21,.58);backdrop-filter:blur(15px);color:#c6c9d2;font-size:12px;line-height:2}.note strong{color:var(--gold);font-weight:600;letter-spacing:.1em}
+.empty{min-height:230px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.025));backdrop-filter:blur(18px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px}
+.empty-mark{width:54px;height:54px;border:1px solid rgba(230,201,155,.45);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:23px;margin-bottom:15px}
+.empty p{margin:0;color:#c5c8d1;font-size:14px;letter-spacing:.08em}
 footer{border-top:1px solid rgba(255,255,255,.13);padding:22px 0 30px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#9298a8;font-size:11px;letter-spacing:.04em}
-@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero{min-height:520px}}
-@media(max-width:560px){.wrap{width:calc(100% - 30px)}header{height:68px}.brand{font-size:14px}nav{gap:14px}nav a{font-size:11px}.hero{min-height:520px;padding:62px 0 70px}h1{font-size:43px}.lead{font-size:14px}.section{padding:28px 0 54px}.grid{grid-template-columns:1fr;gap:11px}.card{min-height:160px;padding:20px}.card-icon{margin:10px 0 3px}.section-top{display:block}.section-index{display:block;margin-top:8px}footer{display:block}footer span{display:block;margin:4px 0}}
+@media(max-width:560px){.wrap{width:calc(100% - 30px)}header{height:68px}.brand{font-size:14px}nav{gap:13px}nav a{font-size:11px}.hero{min-height:410px;padding:58px 0 55px}h1{font-size:43px}.lead{font-size:14px}.section{padding:15px 0 65px}.section-top{display:block}.section-index{display:block;margin-top:8px}.empty{min-height:200px}footer{display:block}footer span{display:block;margin:4px 0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body><div class="wrap">
-<header><div class="brand"><span class="brand-mark">♫</span><span>尤湖沿音乐</span></div><nav><a href="#categories">资源分类</a><a href="#about">关于本站</a><a href="https://github.com/huqingci1234/youhuyan-music" target="_blank" rel="noopener">项目仓库 ↗</a></nav></header>
+<header>
+<div class="brand"><span class="brand-mark">♫</span><span>尤湖沿音乐</span></div>
+<nav><a href="#software">软件分享</a><a href="https://github.com/huqingci1234/youhuyan-music" target="_blank" rel="noopener">项目仓库 ↗</a></nav>
+</header>
 <main>
-<section class="hero"><div class="hero-inner"><div class="kicker">YOUHUYAN MUSIC · SOUND & INSPIRATION</div><h1>把热爱写进<br><em>每一段旋律。</em></h1><p class="lead">一处属于音乐灵感的收藏地。发现原创作品，探索 AI 创作工具，在文字、节奏与声音之间，遇见更多可能。</p><div class="actions"><a class="btn primary" href="#categories">开始探索 <span>↗</span></a><a class="btn" href="#about">了解本站 <span>＋</span></a></div></div></section>
-<section class="section" id="categories"><div class="section-top"><div><h2 class="section-title">探索音乐世界</h2><p class="section-sub">从灵感开始，让创作拥有更多方向。</p></div><span class="section-index">01 / COLLECTION</span></div>
-<div class="grid">
-<article class="card"><span class="card-no">01 — ORIGINAL</span><div class="card-icon">♫</div><h3>原创音乐</h3><p>原创歌曲、作品故事与试听入口。只收录拥有合法分享权限的内容。</p></article>
-<article class="card"><span class="card-no">02 — AI STUDIO</span><div class="card-icon">✧</div><h3>AI 音乐工具</h3><p>音乐生成、编曲辅助与音频处理工具，记录值得尝试的创作方式。</p></article>
-<article class="card"><span class="card-no">03 — LEARNING</span><div class="card-icon">⌁</div><h3>音乐制作教程</h3><p>从歌词构思、编曲思路到混音导出，整理实用的制作经验。</p></article>
-<article class="card"><span class="card-no">04 — SOUNDS</span><div class="card-icon">♬</div><h3>音乐素材</h3><p>可合法使用的音色、采样与音效资源，并注明对应授权方式。</p></article>
+<section class="hero"><div class="hero-inner">
+<div class="kicker">YOUHUYAN MUSIC · SOFTWARE COLLECTION</div>
+<h1>发现好用的<br><em>音乐软件。</em></h1>
+<p class="lead">尤湖沿音乐软件分享站</p>
 </div></section>
-<section id="about" class="note"><strong>关于资源分享</strong><br>本站以资源索引、原创展示与学习交流为目的，不存储或擅自分发未经授权的商业音乐、音源及付费内容。使用第三方资源前，请遵守原作者及平台的许可协议。</section>
+<section class="section" id="software">
+<div class="section-top"><div><h2 class="section-title">软件资源</h2><p class="section-sub">音乐软件与相关工具集中整理。</p></div><span class="section-index">01 / SOFTWARE</span></div>
+<div class="empty"><div class="empty-mark">♫</div><p>资源整理中，敬请期待。</p></div>
+</section>
 </main>
-<footer><span>© 2026 尤湖沿音乐 · 灵感与声音的收藏地</span><span>背景图来源：Dreamer-Paul / Anime-Wallpaper（GitHub）</span></footer>
+<footer><span>© 2026 尤湖沿音乐</span><span>资源分享请遵守软件原作者及平台的授权规定</span></footer>
 </div></body></html>
