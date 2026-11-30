@@ -1,68 +1,52 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#10141c">
-<meta name="description" content="尤湖沿音乐软件分享站">
-<title>尤湖沿音乐 · 软件分享</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111722"><title>尤湖沿音乐资源云</title>
 <style>
-:root{color-scheme:dark;--bg:#10141c;--panel:#171e29;--panel2:#1c2532;--ink:#f3f5f7;--muted:#aab3c0;--line:#303b49;--accent:#d9bd8d}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;color:var(--ink);font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg)}
-body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,14,21,.94),rgba(10,14,21,.84)),linear-gradient(180deg,rgba(10,14,21,.28),#10141c 88%),url("./bj.jpg") center 35%/cover no-repeat}
-.wrap{width:min(1080px,calc(100% - 44px));margin:0 auto}
-header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.12)}
-.brand{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:650;letter-spacing:.08em}
-.brand-mark{width:36px;height:36px;border:1px solid #927c5e;border-radius:10px;display:grid;place-items:center;color:var(--accent);font-size:19px;background:#1b2028}
-nav{display:flex;gap:25px}
-nav a{color:#c4cbd4;text-decoration:none;font-size:13px}
-nav a:hover{color:var(--accent)}
-.hero{padding:88px 0 78px}
-.kicker{color:var(--accent);font-size:11px;letter-spacing:.22em}
-h1{font-size:clamp(38px,6vw,64px);font-weight:650;letter-spacing:.025em;line-height:1.28;margin:18px 0}
-h1 em{font-style:normal;color:var(--accent)}
-.lead{max-width:560px;color:#c0c7d0;font-size:15px;margin:0;letter-spacing:.04em}
-.section{padding:0 0 90px}
-.section-top{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}
-.section-title{font-size:23px;font-weight:600;letter-spacing:.06em;margin:0}
-.section-sub{margin:5px 0 0;color:var(--muted);font-size:13px}
-.section-index{color:var(--accent);font-size:11px;letter-spacing:.16em}
-.empty{min-height:220px;border:1px solid var(--line);border-radius:12px;background:#171e29;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px}
-.empty-mark{width:48px;height:48px;border:1px solid #77684f;border-radius:12px;display:grid;place-items:center;color:var(--accent);font-size:22px;margin-bottom:14px;background:#202733}
-.empty p{margin:0;color:#c2cad4;font-size:14px}
-.empty small{display:block;margin-top:7px;color:#8792a1;font-size:12px}
-footer{border-top:1px solid rgba(255,255,255,.12);padding:20px 0 26px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#8993a1;font-size:11px}
-@media(max-width:600px){.wrap{width:calc(100% - 32px)}header{height:66px}.brand{font-size:14px}nav{gap:14px}nav a{font-size:11px}.hero{padding:68px 0 62px}h1{font-size:42px}.lead{font-size:14px}.section{padding-bottom:65px}.section-top{align-items:start}.section-title{font-size:21px}.section-index{font-size:10px}.empty{min-height:190px;padding:22px}footer{display:block}footer span{display:block;margin:4px 0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{color-scheme:dark;--bg:#10151e;--panel:#192230;--line:#2b394b;--text:#f2f5f8;--muted:#9eabba;--gold:#d8bd8c;--blue:#8eb8ed}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0,#243146 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,"Microsoft YaHei",sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:10px;padding:10px 15px;background:#253246;color:var(--text)}button.primary{background:var(--gold);color:#171a20;border-color:var(--gold);font-weight:700}button:disabled{opacity:.5;cursor:not-allowed}
+.wrap{max-width:1120px;width:calc(100% - 36px);margin:auto}header{height:72px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18}.brand{font-weight:750;letter-spacing:.08em}.brand b{color:var(--gold);font-size:23px;margin-right:10px}.actions{display:flex;gap:9px;align-items:center}
+.hero{padding:55px 0 34px}.eyebrow{color:var(--gold);letter-spacing:.2em;font-size:11px}.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.2;margin:12px 0}.hero p{color:var(--muted);margin:0}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:25px 0 18px}.toolbar input{flex:1;min-width:190px}.field, input,select,textarea{width:100%;background:#111a26;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px 12px;outline:none}.toolbar select{width:auto;min-width:130px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding-bottom:70px}.item{background:linear-gradient(145deg,#1d2938,#17202c);border:1px solid var(--line);border-radius:15px;padding:18px;min-width:0}.tag{display:inline-block;color:var(--gold);font-size:12px;border:1px solid #806e4e;border-radius:20px;padding:2px 9px}.item h3{margin:12px 0 5px;font-size:18px;overflow-wrap:anywhere}.item p{color:var(--muted);font-size:13px;min-height:42px;white-space:pre-wrap}.meta{color:#8190a3;font-size:12px}.links{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.links a{color:var(--blue);text-decoration:none;font-size:13px}.empty{border:1px dashed #465367;border-radius:14px;padding:36px;text-align:center;color:var(--muted);grid-column:1/-1}
+footer{border-top:1px solid #ffffff18;color:#7f8a99;font-size:12px;padding:18px 0 28px}
+dialog{background:#192230;color:var(--text);border:1px solid var(--line);border-radius:16px;width:min(520px,calc(100% - 28px));padding:22px}dialog::backdrop{background:#05080dcc}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.formgrid label{font-size:12px;color:var(--muted)}.formgrid input,.formgrid textarea,.formgrid select{margin-top:5px}.formgrid .wide{grid-column:1/-1}.form-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:18px}.status{font-size:12px;color:var(--muted);min-height:20px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding-top:42px}}
+@media(max-width:520px){.wrap{width:calc(100% - 26px)}header{height:62px}.brand{font-size:13px}.actions button{padding:8px 10px;font-size:12px}.hero{padding:35px 0 24px}.grid{grid-template-columns:1fr}.toolbar select{flex:1}.formgrid{grid-template-columns:1fr}.formgrid .wide{grid-column:auto}.item p{min-height:0}}
 </style>
 </head>
-<body>
-<div class="wrap">
-<header>
-<div class="brand"><span class="brand-mark">♫</span><span>尤湖沿音乐</span></div>
-<nav><a href="#software">软件分享</a><a href="https://github.com/huqingci1234/youhuyan-music" target="_blank" rel="noopener">项目仓库 ↗</a></nav>
-</header>
-<main>
-<section class="hero">
-<div class="kicker">YOUHUYAN MUSIC · SOFTWARE COLLECTION</div>
-<h1>发现好用的<br><em>音乐软件。</em></h1>
-<p class="lead">精选音乐应用与实用工具，分类整理，方便查找与获取。</p>
-</section>
-<section class="section" id="software">
-<div class="section-top">
-<div><h2 class="section-title">软件资源</h2><p class="section-sub">音乐软件与相关工具集中整理。</p></div>
-<span class="section-index">01 / SOFTWARE</span>
+<body><div class="wrap">
+<header><div class="brand"><b>♫</b>尤湖沿音乐资源云</div><div class="actions"><span id="syncState" class="status">正在连接…</span><button id="loginBtn">管理员登录</button><button id="addBtn" class="primary" hidden>＋ 添加资源</button></div></header>
+<section class="hero"><div class="eyebrow">YOUHUYAN · MUSIC RESOURCE LIBRARY</div><h1>好用的软件，<br>一处整理，随时更新。</h1><p>电脑、手机和电视资源统一管理。打开同一个链接，始终查看最新内容。</p></section>
+<div class="toolbar"><input id="search" placeholder="搜索软件名称或介绍…"><select id="platform"><option value="">全部平台</option><option>Windows</option><option>Android</option><option>TV</option><option>macOS</option><option>Linux</option><option>其他</option></select></div>
+<main id="cards" class="grid"><div class="empty">正在读取云端资源…</div></main>
+<footer>© 2026 尤湖沿音乐资源云 · 资源链接以软件作者官方发布为准</footer>
 </div>
-<div class="empty">
-<div class="empty-mark">♫</div>
-<p>资源整理中，敬请期待。</p>
-<small>后续将陆续添加软件介绍、版本信息与下载入口</small>
-</div>
-</section>
-</main>
-<footer><span>© 2026 尤湖沿音乐</span><span>请遵守软件原作者及平台的授权规定</span></footer>
-</div>
-</body>
-</html>
+<dialog id="authDialog"><h3>管理员登录</h3><p class="status">使用管理员账号登录后即可管理资源。</p><label>邮箱<input id="email" type="email" autocomplete="username"></label><br><label>密码<input id="password" type="password" autocomplete="current-password"></label><p id="authMsg" class="status"></p><div class="form-actions"><button data-close="authDialog">取消</button><button id="signIn" class="primary">登录</button></div></dialog>
+<dialog id="editDialog"><h3 id="editTitle">添加资源</h3><div class="formgrid">
+<label>软件名称<input id="fTitle" maxlength="80"></label><label>平台<select id="fPlatform"><option>Windows</option><option>Android</option><option>TV</option><option>macOS</option><option>Linux</option><option>其他</option></select></label>
+<label>版本号<input id="fVersion" maxlength="40" placeholder="例如：v1.2.0"></label><label>官方网站<input id="fWebsite" type="url" placeholder="https://…"></label>
+<label class="wide">软件介绍<textarea id="fDescription" rows="3" maxlength="500"></textarea></label><label class="wide">下载地址<input id="fDownload" type="url" placeholder="https://…"></label>
+</div><p id="editMsg" class="status"></p><div class="form-actions"><button data-close="editDialog">取消</button><button id="saveItem" class="primary">保存</button></div></dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="./config.js"></script>
+<script>
+(()=>{const $=id=>document.getElementById(id);let db=null,user=null,items=[],editing=null;
+const cfg=window.YH_CONFIG;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function state(s){$("syncState").textContent=s}
+function safeUrl(s){try{const u=new URL(s);return ["https:","http:"].includes(u.protocol)?u.href:"#"}catch{return "#"}}
+function render(){const q=$("search").value.trim().toLowerCase(),p=$("platform").value;const list=items.filter(x=>(!p||x.platform===p)&&(!q||[x.title,x.description,x.platform].join(" ").toLowerCase().includes(q)));$("cards").innerHTML=list.length?list.map(x=>'<article class="item"><span class="tag">'+esc(x.platform)+'</span><h3>'+esc(x.title)+'</h3><p>'+esc(x.description||"暂无介绍")+'</p><div class="meta">'+(x.version?"版本："+esc(x.version):"")+'</div><div class="links">'+(x.website_url?'<a href="'+esc(safeUrl(x.website_url))+'" target="_blank" rel="noopener">官方网站 ↗</a>':"")+(x.download_url?'<a href="'+esc(safeUrl(x.download_url))+'" target="_blank" rel="noopener">获取软件 ↗</a>':"")+'</div>'+(user?'<div class="links"><a href="#" data-edit="'+esc(x.id)+'">编辑</a><a href="#" data-delete="'+esc(x.id)+'">删除</a></div>':"")+'</article>').join(""):'<div class="empty">暂时没有匹配的资源。</div>'}
+async function load(){if(!db){state("待配置云端");$("cards").innerHTML='<div class="empty">云端尚未配置。管理员完成一次性配置后，这里会自动显示资源。</div>';return}state("同步中…");const {data,error}=await db.from("resources").select("*").order("created_at",{ascending:false});if(error){state("读取失败");$("cards").innerHTML='<div class="empty">云端读取失败：'+esc(error.message)+'</div>';return}items=data||[];render();state("已同步 · "+items.length+" 条")}
+function openEdit(x){editing=x||null;$("editTitle").textContent=x?"编辑资源":"添加资源";$("fTitle").value=x?.title||"";$("fPlatform").value=x?.platform||"Windows";$("fVersion").value=x?.version||"";$("fWebsite").value=x?.website_url||"";$("fDescription").value=x?.description||"";$("fDownload").value=x?.download_url||"";$("editMsg").textContent="";$("editDialog").showModal()}
+$("loginBtn").onclick=()=>user?db.auth.signOut().then(()=>{user=null;syncAuth()}):$("authDialog").showModal();
+async function syncAuth(){const {data}=await db.auth.getSession();user=data.session?.user||null;$("loginBtn").textContent=user?"退出登录":"管理员登录";$("addBtn").hidden=!user;render()}
+$("signIn").onclick=async()=>{const {error}=await db.auth.signInWithPassword({email:$("email").value,password:$("password").value});$("authMsg").textContent=error?error.message:"登录成功";if(!error){$("authDialog").close();await syncAuth()}}
+$("addBtn").onclick=()=>openEdit();
+$("saveItem").onclick=async()=>{const title=$("fTitle").value.trim();if(!title){$("editMsg").textContent="请填写软件名称";return}const row={title,platform:$("fPlatform").value,version:$("fVersion").value.trim(),website_url:$("fWebsite").value.trim(),description:$("fDescription").value.trim(),download_url:$("fDownload").value.trim()};$("saveItem").disabled=true;const result=editing?await db.from("resources").update(row).eq("id",editing.id):await db.from("resources").insert(row);$("saveItem").disabled=false;if(result.error){$("editMsg").textContent="保存失败："+result.error.message;return}$("editDialog").close();await load()};
+$("cards").onclick=async e=>{const edit=e.target.closest("[data-edit]"),del=e.target.closest("[data-delete]");if(edit){e.preventDefault();openEdit(items.find(x=>x.id===edit.dataset.edit))}if(del){e.preventDefault();if(confirm("确定删除这条资源吗？")){const {error}=await db.from("resources").delete().eq("id",del.dataset.delete);if(error)alert("删除失败："+error.message);else load()}}};
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>$(b.dataset.close).close());$("search").oninput=render;$("platform").onchange=render;
+if(window.supabase&&cfg?.url&&cfg?.anonKey){db=window.supabase.createClient(cfg.url,cfg.anonKey,{realtime:{params:{eventsPerSecond:5}}});db.auth.onAuthStateChange(()=>syncAuth());db.channel("resource-changes").on("postgres_changes",{event:"*",schema:"public",table:"resources"},load).subscribe();syncAuth();load()}else load();
+})();
+</script></body></html>
